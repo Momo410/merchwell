@@ -20,7 +20,7 @@ export const shopConfig = {
       isEnabled: false,
     },
     vercel: {
-      isEnabled: false,
+      isEnabled: true,
     },
   },
   auth: {
